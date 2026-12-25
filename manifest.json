@@ -1,0 +1,14 @@
+{
+  "name": "Payut Kiangbangyang - Portfolio",
+  "short_name": "Payut",
+  "description": "Projects and activities by Payut Kiangbangyang.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a162c",
+  "theme_color": "#0a162c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
